@@ -1,0 +1,103 @@
+{
+    "GlobalConfiguration": {
+        "BaseUrl": "http://localhost:5187"
+    },
+    "Routes": [
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/author/get/{AuthorId}",
+            "UpstreamHttpMethod": [ "Get" ],
+            "DownstreamPathTemplate": "/api/author/get/{AuthorId}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5123
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/author/list",
+            "UpstreamHttpMethod": [ "Get" ],
+            "DownstreamPathTemplate": "/api/author/get-all",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5123
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/author/create",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamPathTemplate": "/api/author/create",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5123
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/author/delete/{AuthorId}",
+            "UpstreamHttpMethod": [ "Delete" ],
+            "DownstreamPathTemplate": "/api/author/delete/{AuthorId}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5123
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/book/get/{BookId}",
+            "UpstreamHttpMethod": [ "Get" ],
+            "DownstreamPathTemplate": "/api/book/get/{BookId}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5218
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/book/list",
+            "UpstreamHttpMethod": [ "Get" ],
+            "DownstreamPathTemplate": "/api/book/get-all",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5218
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/book/create",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamPathTemplate": "/api/book/create",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5218
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/api-gateway/v1/book/delete/{BookId}",
+            "UpstreamHttpMethod": [ "Delete" ],
+            "DownstreamPathTemplate": "/api/book/delete/{BookId}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5218
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MicSerArch.API.Gateway/MicSerArch.API.Gateway.csproj" />
+    <Project Path="src/MicSerArch.Author.API/MicSerArch.Author.API.csproj" />
+    <Project Path="src/MicSerArch.Book.API/MicSerArch.Book.API.csproj" />
+  </Folder>
+</Solution>

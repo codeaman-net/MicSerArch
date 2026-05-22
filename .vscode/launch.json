@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "projectPath": "${workspaceFolder}/src/MicSerArch.API.Gateway/MicSerArch.API.Gateway.csproj",
+            "name": "API Gateway Service",
+            "type": "dotnet",
+            "request": "launch"
+        },
+        {
+            "projectPath": "${workspaceFolder}/src/MicSerArch.Author.API/MicSerArch.Author.API.csproj",
+            "name": "Author Service",
+            "type": "dotnet",
+            "request": "launch"
+        },
+        {
+            "projectPath": "${workspaceFolder}/src/MicSerArch.Book.API/MicSerArch.Book.API.csproj",
+            "name": "Book Service",
+            "type": "dotnet",
+            "request": "launch"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Run All Services",
+            "configurations": [
+                "API Gateway Service",
+                "Author Service",
+                "Book Service"
+            ]
+        }
+    ]
+}
